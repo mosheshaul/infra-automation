@@ -1,0 +1,17 @@
+# Ignore log files and logs directory
+logs/
+*.log
+
+# Ignore machine config JSON
+configs/
+*.json
+
+# Bytecode, backups, etc...
+__pycache__/
+*.pyc
+*.pyo
+*.bak
+*.swp
+
+# Ignore the venv folder
+venv/
